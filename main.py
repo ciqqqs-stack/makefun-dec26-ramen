@@ -7,7 +7,7 @@ from pathlib import Path
 LINE = (
     "Toast 2tbsp miso in sesame oil till brick-red, whisk in 500ml chicken "
     "stock simmered 15min with ginger+shiitake, pour over 120g fresh ramen "
-    "noodles boiled 90s, top 6½min egg, chashu, scallions, corn."
+    "boiled 90s, top 6½min egg, scallions, corn, chili oil."
 )
 
 MAX_CHARS = 200

@@ -4,13 +4,13 @@
 
 # One-Line Recipe for the Perfect Bowl of Ramen
 
-> Toast 2tbsp miso in sesame oil till brick-red, whisk in 500ml chicken stock simmered 15min with ginger+shiitake, pour over 120g fresh ramen noodles boiled 90s, top 6½min egg, chashu, scallions, corn.
+> Toast 2tbsp miso in sesame oil till brick-red, whisk in 500ml chicken stock simmered 15min with ginger+shiitake, pour over 120g fresh ramen boiled 90s, top 6½min egg, scallions, corn, chili oil.
 
-199 characters (limit: 200).
+194 characters (limit: 200).
 
 ## Why it works
 
-Every element the brief asks for is in the one sentence, with numbers a cook can follow tonight: a 500ml chicken-stock broth built by simmering ginger and shiitake for 15 minutes, 120g of fresh ramen noodles boiled for 90 seconds, miso as the seasoning, and egg, chashu, scallions and corn on top. The memorable trick comes first and doubles as the tare: toasting the miso in sesame oil until it turns brick-red, the Sapporo-style move that deepens a plain supermarket miso into something roasted and nutty before the stock ever touches it. The 6½-minute egg timing signals a jammy yolk without spending words on it, and the whole line reads in cooking order, so it can be followed left to right at the stove.
+Every element the brief asks for is in the one sentence, with numbers a cook can follow tonight: a 500ml chicken-stock broth built by simmering ginger and shiitake for 15 minutes, 120g of fresh ramen noodles boiled for 90 seconds, miso as the seasoning, and egg, scallions, corn and a chili-oil finish on top — all pantry or supermarket items, no hours-long chashu needed tonight. The memorable trick comes first and doubles as the tare: toasting the miso in sesame oil until it turns brick-red, the Sapporo-style move that deepens a plain supermarket miso into something roasted and nutty before the stock ever touches it. The 6½-minute egg timing signals a jammy yolk without spending words on it, and the whole line reads in cooking order, so it can be followed left to right at the stove.
 
 ## How to run
 

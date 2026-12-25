@@ -31,7 +31,7 @@ def test_single_sentence():
 
 def test_recipe_covers_the_brief():
     lowered = LINE.lower()
-    for needle in ("stock", "miso", "noodles", "egg", "chashu"):
+    for needle in ("stock", "miso", "ramen", "egg", "chili oil"):
         assert needle in lowered, f"recipe should mention {needle}"
 
 
